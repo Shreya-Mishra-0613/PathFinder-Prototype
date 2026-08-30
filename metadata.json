@@ -1,0 +1,6 @@
+{
+  "name": "SkillRoute AI",
+  "description": "An Adaptive AI Learning Planner that personalizes learning paths based on skill gap analysis, prerequisite graph traversal, hybrid recommendation, interactive assessments, and dynamic replanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
